@@ -1,8 +1,17 @@
 say "stop gooning abinav"
 
-say 3 48
-
 say "4"
 
 say 555
 
+say "abinav"
+
+say 2 + 3
+
+say 2 + 3 + 4
+
+say 10 - 2 - 3
+
+say 2 + 3 * 4
+
+say (2 + 3) * 4

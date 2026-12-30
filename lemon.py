@@ -17,6 +17,7 @@ with open(filename) as file:
             instruction = parse(tokens)
         except ValueError as error:
             print(f"{filename}:{number}: {error}")
+            continue
 
         match instruction:
             case ("SAY", value):
