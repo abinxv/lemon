@@ -44,7 +44,8 @@ def lex(line):
             tokens.append(Token(TokenType.NUMBER, int(line[position:end])))
             position = end
 
-        elif char in symbols:
+        elif char in symbols: 
+            # symbols dict makes it easier rather than typing diff statement for each symbol
             tokens.append(Token(symbols[char], char))
             position += 1
 
@@ -53,7 +54,8 @@ def lex(line):
 
     return tokens
             
-if __name__ == "__main__": # if we just want to run this file by itself
-    print(lex(input("enter: ")))
+if __name__ == "__main__":
+    for token in lex(input("enter: ")): # if we just want to run this file by itself
+        print(token)
 
 

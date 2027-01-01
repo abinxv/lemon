@@ -15,7 +15,8 @@ def parse(tokens):
     raise ValueError(f"i don't know how to {first.value}")
 
 
-def parse_say(tokens):
+def parse_say(tokens): 
+    # say must be followed by text or number
 
     can_say = [TokenType.TEXT, TokenType.NUMBER]
 
@@ -23,3 +24,8 @@ def parse_say(tokens):
         raise ValueError("say needs text in quotes")
 
     return ("SAY", tokens[1])
+
+
+if __name__ == "__main__": # if we just want to run this file by itself
+    from lexer import lex
+    print(parse(lex(input("enter: "))))
